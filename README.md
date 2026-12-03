@@ -8,51 +8,9 @@ Companion OS teaches coping skills, grounding techniques, and self-awareness to 
 
 It is built first for people who never received the basics, or lost them: after a life disruption, a period of living under someone else's rules, a health event, or a long season of isolation. The same tools work for anyone who wants them.
 
-## Screenshots
+<img src="docs/screenshots/chat.png" alt="Chat" width="600">
 
-### One conversation, in order
-
-<table>
-<tr>
-<td width="50%"><img src="docs/screenshots/chat.png" alt="Chat"><br>1. Stuck on a cover letter</td>
-<td width="50%"><img src="docs/screenshots/call-button.png" alt="Call button"><br>2. The call button</td>
-</tr>
-<tr>
-<td><img src="docs/screenshots/call-crisis.png" alt="Grounding before a call"><br>3. Grounding before a call</td>
-<td><img src="docs/screenshots/call-number.png" alt="The right number"><br>4. The right number for the country</td>
-</tr>
-</table>
-
-### Account
-
-<table>
-<tr>
-<td width="50%"><img src="docs/screenshots/conversations.png" alt="Conversations"><br>Conversations and daily limits</td>
-<td width="50%"><img src="docs/screenshots/delete-account.png" alt="Delete account"><br>Account deletion</td>
-</tr>
-</table>
-
-### Impact survey
-
-<table>
-<tr>
-<td width="50%"><img src="docs/screenshots/survey-en.png" alt="Impact survey at signup"><br>At signup</td>
-<td width="50%"><img src="docs/screenshots/survey-followup.png" alt="Impact survey after 4 weeks"><br>The same survey after 4 weeks</td>
-</tr>
-<tr>
-<td><img src="docs/screenshots/survey-fi.png" alt="Impact survey in Finnish"><br>In Finnish</td>
-<td><img src="docs/screenshots/survey-et.png" alt="Impact survey in Estonian"><br>In Estonian</td>
-</tr>
-</table>
-
-### Pilot pages
-
-<table>
-<tr>
-<td width="50%"><img src="docs/screenshots/landing.png" alt="Landing page"><br>Landing page</td>
-<td width="50%"><img src="docs/screenshots/partner.png" alt="Partner with us"><br>Partner form</td>
-</tr>
-</table>
+More screenshots at the end: [see all screenshots](#screenshots).
 
 ## Safety
 
@@ -110,6 +68,27 @@ Built with Django and PostgreSQL. The invite-only pilot started in May 2026 and 
 The pilot also included crisis detection in Finnish, Estonian and English, help reading patterns of grooming and sextortion in messages users share, and an optional impact survey at signup and after 4 weeks.
 
 The project continues. Version 2 will be rebuilt as an agentic system. It will not be public, but I will show it on my channels when it is ready.
+
+## Screenshots
+
+### One conversation, in order
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/chat.png" alt="Chat"><br>1. Stuck on a cover letter</td>
+<td width="50%"><img src="docs/screenshots/call-button.png" alt="Call button"><br>2. The call button</td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/call-crisis.png" alt="Grounding before a call"><br>3. Grounding before a call</td>
+<td><img src="docs/screenshots/call-number.png" alt="The right number"><br>4. The right number for the country</td>
+</tr>
+</table>
+
+### More screenshots
+
+- Account: [conversations and daily limits](docs/screenshots/conversations.png), [account deletion](docs/screenshots/delete-account.png)
+- Impact survey: [at signup](docs/screenshots/survey-en.png), [after 4 weeks](docs/screenshots/survey-followup.png), [in Finnish](docs/screenshots/survey-fi.png), [in Estonian](docs/screenshots/survey-et.png)
+- Pilot pages: [landing page](docs/screenshots/landing.png), [partner form](docs/screenshots/partner.png), [privacy notice](docs/screenshots/privacy.png)
 
 ## Built by
 
