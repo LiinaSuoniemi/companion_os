@@ -2,15 +2,15 @@
 
 An educational AI companion built for people who need more than a chatbot.
 
+<img src="docs/screenshots/chat.png" alt="Chat" width="600">
+
+More screenshots at the end: [see all screenshots](#screenshots).
+
 ## What it is
 
 Companion OS teaches coping skills, grounding techniques, and self-awareness to people whose brains work differently under stress. It does not replace professional help. It fills the gap between having nothing and having everything.
 
 It is built first for people who never received the basics, or lost them: after a life disruption, a period of living under someone else's rules, a health event, or a long season of isolation. The same tools work for anyone who wants them.
-
-<img src="docs/screenshots/chat.png" alt="Chat" width="600">
-
-More screenshots at the end: [see all screenshots](#screenshots).
 
 ## Safety
 
