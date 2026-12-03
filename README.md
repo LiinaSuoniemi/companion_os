@@ -10,22 +10,49 @@ It is built first for people who never received the basics, or lost them: after 
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Chat](docs/screenshots/chat.png) | ![Call button](docs/screenshots/call-button.png) |
-| Chat | Call button |
-| ![Grounding before a call](docs/screenshots/call-crisis.png) | ![The right number](docs/screenshots/call-number.png) |
-| Grounding before a call | The right number for the country |
-| ![Conversations](docs/screenshots/conversations.png) | ![Delete account](docs/screenshots/delete-account.png) |
-| Conversations and daily limits | Account deletion |
-| ![Landing page](docs/screenshots/landing.png) | ![Partner with us](docs/screenshots/partner.png) |
-| Landing page (pilot) | Partner form (pilot) |
+### One conversation, in order
 
-| ![Impact survey at signup](docs/screenshots/survey-en.png) | ![Impact survey after 4 weeks](docs/screenshots/survey-followup.png) |
-|---|---|
-| Impact survey at signup | The same survey after 4 weeks |
-| ![Impact survey in Finnish](docs/screenshots/survey-fi.png) | ![Impact survey in Estonian](docs/screenshots/survey-et.png) |
-| In Finnish | In Estonian |
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/chat.png" alt="Chat"><br>1. Stuck on a cover letter</td>
+<td width="50%"><img src="docs/screenshots/call-button.png" alt="Call button"><br>2. The call button</td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/call-crisis.png" alt="Grounding before a call"><br>3. Grounding before a call</td>
+<td><img src="docs/screenshots/call-number.png" alt="The right number"><br>4. The right number for the country</td>
+</tr>
+</table>
+
+### Account
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/conversations.png" alt="Conversations"><br>Conversations and daily limits</td>
+<td width="50%"><img src="docs/screenshots/delete-account.png" alt="Delete account"><br>Account deletion</td>
+</tr>
+</table>
+
+### Impact survey
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/survey-en.png" alt="Impact survey at signup"><br>At signup</td>
+<td width="50%"><img src="docs/screenshots/survey-followup.png" alt="Impact survey after 4 weeks"><br>The same survey after 4 weeks</td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/survey-fi.png" alt="Impact survey in Finnish"><br>In Finnish</td>
+<td><img src="docs/screenshots/survey-et.png" alt="Impact survey in Estonian"><br>In Estonian</td>
+</tr>
+</table>
+
+### Pilot pages
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/landing.png" alt="Landing page"><br>Landing page</td>
+<td width="50%"><img src="docs/screenshots/partner.png" alt="Partner with us"><br>Partner form</td>
+</tr>
+</table>
 
 ## Safety
 
